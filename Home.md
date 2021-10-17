@@ -1,6 +1,6 @@
 Welcome to the team-theta wiki!
 
-Link to Read.me: [Readme](../blob/main/README.md)
+Link to README.md: [Readme](../blob/main/README.md)
 
 Link to Prototype:
 
