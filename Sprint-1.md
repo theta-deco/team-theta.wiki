@@ -1,0 +1,1 @@
+First sprint aimed to complete wireframes, low fidelity prototype, user testing, and skeleton framework.
