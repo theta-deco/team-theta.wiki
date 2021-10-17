@@ -1,9 +1,9 @@
 Welcome to the team-theta wiki!
 
-Link to README.md: [Readme](../blob/main/README.md)
+[README.md](../blob/main/README.md)
 
-Link to Prototype:
+Prototype:
 
-Link to Design Process Overview Wiki: [Design Process Overview](.//Design-Process-Overview)
+[Design Process Overview](.//Design-Process-Overview)
 
-Link to Ongoing Documentation of Work Wiki:
+Ongoing Documentation of Work Wiki:
