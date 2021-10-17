@@ -4,6 +4,6 @@ Link to Read.me: [Readme](../blob/main/README.md)
 
 Link to Prototype:
 
-Link to Design Process Overview Wiki:
+Link to Design Process Overview Wiki: [Design Process Overview](./design_process_overview)
 
 Link to Ongoing Documentation of Work Wiki:
