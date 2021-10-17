@@ -1,6 +1,6 @@
 Welcome to the team-theta wiki!
 
-Link to Read.me:
+Link to Read.me: [Readme](../../README.md)
 
 Link to Prototype:
 
