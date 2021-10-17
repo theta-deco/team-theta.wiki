@@ -1,3 +1,15 @@
+#Points to discuss
+- Conference poster & Promotional Material: link to this up front so we see it first;  
+- Link to the prototype, and instructions for how to deploy and use it, including any
+login credentials;  
+- Summary: what is the problem/opportunity space and how did you address it?  
+- Process: how did you tackle this problem? Use images and extended captions to  
+explain the design process and how your ideas evolved. Mention any limitations and
+relevant theory.  
+- Include a list of who did what in the project.  
+- Aim for no more than 1,000 words plus images. References not included in count.
+Reference in any style, but be consistent.  
+
 # Problem space
 The target area to be explored is distractions in the workspace focusing on undergraduate students. Interviews were conducted and it was found that distractions are a major problem. All undergraduate interviewees frequently had issues with distractions, affecting their productivity, sleep schedule, and stress levels. Subjects interviewed were much more distractible when they hadn’t achieved complete focus on their task yet. This could be related to the ‘flow’ state, where people get fully immersed in what they are doing. Therefore, for this project, a design might be considered which attempts to get people focused, since distractions are less of an issue once the user is focused. 
 Distractions can manifest in a variety of ways. Inadvertent physical distractions, such as sounds or human disruptions, such as asking for favours or chatting. People frequently distract themselves from work when they are not fully focused leading to a drop in production. Finally, digital overload is another form of distraction where a student will attempt to interact with too many differing digital outlets. This concept was explored in the paper, Digital Distractions (Priyanshi, 2017), with some effects like Fear of Being Offline (FOBO), Fear of Missing Out (FOMO) and nomophobia (Fear of being away from mobile). Finally, the interviews found that some behaviours matched digital overload. Interviewees were found to frequently distract themselves on things like Youtube, Snapchat, Messenger, Reddit, and TikTok.
