@@ -276,10 +276,10 @@ Before starting with coding the app, we considered various tools to create the a
 
 For the online aspects we&#39;re using firebase for database functionality since it has seamless integration with flutter, is always online and is free during development.
 
-![](RackMultipart20211018-4-x5qbtq_html_910e1b5f0c6bb82d.png)
+![](https://cdn.discordapp.com/attachments/899510921993531422/899532232866283600/dev_1.png)
 
 To start with development early, we had 2 team members start creating the app while the rest of the team focused on other aspects of the project. This was the first working page created which had nothing but a button which increments a number.
 
-![](RackMultipart20211018-4-x5qbtq_html_b87a4c2979b6ce9b.png)
+![](https://cdn.discordapp.com/attachments/899510921993531422/899532235051507733/dev_2.png)
 
 Additionally in the time before moving on to testing round 2, pages were starting to be created. This had a few issues such as what is above, where the top and bottom bars were duplicated every time a page was clicked, but these issues were quickly fixed.
