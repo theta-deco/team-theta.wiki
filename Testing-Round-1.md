@@ -250,4 +250,6 @@ Starting with the SUS evaluation, the average SUS score is 62.91666667.
 
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/899532046760824852/sus_eval.png"/>
 
+By comparing the score to this chart, we can see this corresponds to a C, which means there is still a lot of improvement to be made to the app for usability as only As are accepted in practice.
+
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/899532092914958356/sus.png"/>
