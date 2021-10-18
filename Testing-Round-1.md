@@ -36,3 +36,103 @@ To keep the user aware of what is distracting them, a duplicate concept will be 
 
 The target audience of the application is undergraduate university students, commonly between the ages of 18 - 30. Interviews revealed that this demographic, generally in their first stages of self-management, have poor time management, organisation skills, impulse control, and focus (Patil R, 2021). Conversely, those who have more experience in a professional environment are able to recover from distractions more efficiently. Undergraduate university students prioritise high enjoyment activities such as participating in hobbies, non-work activities. Others, who have more experience in a professional environment, understand the importance of prioritising seemingly low enjoyment activities and completing important tasks first. An application to solve or bring awareness to the distractions domain would have a greater impact on those in their first stages of self-management.
 
+## MVP
+
+### User/system Requirements TOM
+
+| **Problem Statement:**
+Design and develop a mobile application that users can easily log their symptoms, access their health history, schedule medication intake and record appointment times, and manage their professional health contacts. |
+| --- |
+| **System Concept:**
+This application aims to track user&#39;s past and current health history.The app will contain 5 main sections: log symptoms, view symptom history, view all medical records, schedule medication intake, schedule appointment times.The app works by displaying a virtual model where you can select part of its body to track a symptom or view history of symptoms for that particular area of the body. Users can also log what medication they take on the calendar page and their appointment times.
+The application will sync with government organisations such as MyGov and Medicare to share your personal medical history, prescriptions, and previous appointment information (Doctor name, things discussed, etc.) Along with this, new appointments from the app&#39;s in-built calendar will be synchronised with the user&#39;s personal calendar to avoid redundant data.
+Additionally, the app will store the names and numbers of health professionals they have already seen. The application will require high privacy and security standards as well as consent from users to ensure trust and encourage use. These options need to be easily accessible to the user within their profile.
+
+NOTES:The combination of both ideas will focus on the social aspect of distractions and FOMO (as discussed in the research papers). A rough concept: Users can select another user as a partner, when one user is distracted and the other is focused on work, the focused user will be persuaded by an in-game character (? doesn&#39;t quite work with the overall concept, relates more to concept 1) to check out what user 2 is doing and copy them (concept 1). If both users are on task the application will play a variety of stimuli to distract them (concept 2). This rough concept takes aspects from concept 1 and 2 while incorporating a social aspect.
+
+- Users are presented with persuasive forms of distraction and must prevent themselves from becoming distracted.
+- Distractions are represented through other users
+  1. **Social** aspect originates here
+    - Pairs have a distraction score (high distraction score = worse work ethic)
+    - On a friends list users can see how their pairs rank
+ |
+| **Interaction Paradigm:**
+Mobile | **Interaction Mode:**
+Manipulating and Navigating | **Key Interface Metaphors:**
+Virtual Assistant – Attempts to answer questions the user might have. Better than a person as health information is confidential.
+Navigation Iconography - home icon is a widely intuitive feature that can be recognised as the default page
+Form – Forms for users to record health information.
+Tabs - To identity different categories in a folder like appearance
+Calendar – Way to schedule medication/appointments. |
+
+### Key Insights from Part B Interviews
+
+Interviewee A
+
+- Phone distractions and social medias seem to be the biggest factors
+- Have problems starting/beginning work
+- Phones before sleep
+- Sleep schedules are hard to maintain when distractions exist
+- Study spaces seem to affect user frequency of distractions
+- Interviewee a proposes rewarding themselves for completing work
+- Distractions happen very frequently due to their notification use
+- Hyperfocusing seems to dictate the amount of work done regardless of where the interviewee is
+- Phone blockers for the interviewee don&#39;t seem to do anything beneficial
+
+Interviewee B
+
+- Computers and youtube serve as the main distractor
+- Often distracted
+- Looking at ways to fight distractions and get back to focusing on tasks
+
+Interviewee C
+
+- silent/at home work environment
+- Finds themselves getting very distracted
+- Does not block uptime from themselves
+- Want to maintain good health
+
+Interviewee D
+
+- Gets distracted by work
+- Is able to separate distractions and work/life/free time
+- Able to focus on things they are interested in
+- Has a way to sort out diverging from distracting paths
+
+Interviewee E
+
+- Most frequent cause for distractions is escaping from stress
+- Mobile phone is the most frequent tool for distractions – goes to bed and reads since that&#39;s comfortable
+- Recovers from distractions by getting bored which leads to going back to work
+- Highly distracted by human interactions, gives a story from practical: &quot;a tutor comes over and asks, how are you doing, just instant train of thought completely gone off the rails.&quot;
+- Distractions mostly come when starting work, highly focused once started &quot;if I find that I cannot focus on whatever it is that I&#39;m supposed to be focusing on then reading is good&quot;
+- Not very organised workplace but doesn&#39;t consider that a major factor of distractions
+- Hasn&#39;t tried any apps to reduce distractions
+- Values relaxation very highly (reading, likes bed, playing games, escaping from work)
+
+###
+
+
+## Wireframes
+
+### List of MVP features
+
+![](RackMultipart20211018-4-x5qbtq_html_813747bf790793da.jpg)
+
+### Wireframes 1
+
+![](RackMultipart20211018-4-x5qbtq_html_37276854f74a476e.png) ![](RackMultipart20211018-4-x5qbtq_html_b28aba43a37b4093.png) ![](RackMultipart20211018-4-x5qbtq_html_4824f9e25c3acfad.png)
+
+![](RackMultipart20211018-4-x5qbtq_html_a0c673347a755f57.png) ![](RackMultipart20211018-4-x5qbtq_html_e1fcc03be328e63c.png)
+
+### Wireframes 2
+
+![](RackMultipart20211018-4-x5qbtq_html_74587b7c9eae0c44.png) ![](RackMultipart20211018-4-x5qbtq_html_49baf61c553d866b.png)
+
+![](RackMultipart20211018-4-x5qbtq_html_8be519db7a3f901d.png)
+
+![](RackMultipart20211018-4-x5qbtq_html_e0fb687aaee76bb4.png)
+
+### Wireframes 3
+
+![](RackMultipart20211018-4-x5qbtq_html_70750350fd287dcf.png) ![](RackMultipart20211018-4-x5qbtq_html_1ada4861091dc660.png) ![](RackMultipart20211018-4-x5qbtq_html_34576c22e5c4f672.png) ![](RackMultipart20211018-4-x5qbtq_html_497b362cc2f1409.png)
