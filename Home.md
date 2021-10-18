@@ -9,9 +9,9 @@ Prototype:
 Ongoing Documentation of Work Wiki:
 
 Table of Contents:
-[Introduction]()
-[Gantt chart]()
-[Testing round 1]()
-[Testing round 2]()
-[Testing round 3]()
-[Appendix]()
+- [Introduction]()
+- [Gantt chart]()
+- [Testing round 1]()
+- [Testing round 2]()
+- [Testing round 3]()
+- [Appendix]()
