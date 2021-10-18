@@ -8,7 +8,7 @@ Prototype:
 
 Ongoing Documentation of Work Wiki:
 
-# Table of Contents:
+# Table of Contents
 - [Introduction](https://github.com/theta-deco/team-theta/wiki/Introduction)
 - [Testing round 1]()
 - [Testing round 2]()
