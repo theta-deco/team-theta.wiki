@@ -1,4 +1,4 @@
-![](https://cdn.discordapp.com/attachments/885344500262764574/899510748009598996/metroid_bread.png)
+<img src="https://cdn.discordapp.com/attachments/885344500262764574/899510748009598996/metroid_bread.png" width="200">
 
 ## Introduction
 During part B research was conducted via 
