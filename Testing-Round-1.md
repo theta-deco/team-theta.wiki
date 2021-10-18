@@ -1,3 +1,5 @@
+![](https://cdn.discordapp.com/attachments/885344500262764574/899510748009598996/metroid_bread.png)
+
 ## Introduction
 During part B research was conducted via 
 We then had ____2 concepts in contention_____
