@@ -157,20 +157,19 @@ Using the insights gained from the wireframes, two low fidelity prototypes were 
 <img src="https://cdn.discordapp.com/attachments/899531986169896980/899532031074136074/lf6.png" width="200"/>
 <img src="https://cdn.discordapp.com/attachments/899531986169896980/899532032504369222/lf7.png" width="200"/>
 
-
 ## User Testing Plan
 
 The low fidelity prototype was designed predominantly to test the usability of the application. To receive feedback, it was decided that the Think Aloud method would be used in conjunction with a SUS analysis. Think Aloud was selected over other qualitative methods such as Time on Task, as users are not required to use the app within a specific time frame. Think Aloud meant that problems could be identified and analysed deeply with the user, ultimately pathing the way for the rest of the prototype creation. Additionally, SUS was selected to initially identify if there were any usability problems. Coupled with Think Aloud, the team will be able to identify the issue and diagnose it effectively. Finally, the testing would include an interview, further discussing the results of the SUS analysis and how it compares with the Think Aloud task completed. To ensure testing was conducted in the same manner across all users, a user testing plan was created. During user testing, users were provided with an outline of the prototype concept. Context was presented at the start of the session or after interview question 2 to the users. This was to eliminate bias when users would interact with the prototype for the first time.
 
 Two orders
 
-|
+Order 1:
 1. Script
 2. User tasks
 3. Interview questions
-  1. 1 - 9
 4. SUS
- |
+
+Order 2:
 1. User tasks
 2. Interview questions
   1. 1 &amp; 2
@@ -178,8 +177,6 @@ Two orders
 4. Interview questions
   1. 3 - 9
 5. SUS
- |
-| --- | --- |
 
 ### Method
 
@@ -234,3 +231,21 @@ Medium Fidelity/Future
 **SUS Evaluation:**
 
 SUS will be used since it is quick, easy and a small sample size is acceptable; so we can quickly move through iterations. It will be used to identify the largest usability issues in the design.
+
+## Key Insights
+
+Key insights gained from the low fidelity prototype testing and results were that of the following:
+
+- Desire for better navigation to be implemented
+  - Included addressing different issues found in user testing (e.g. making every page able to be navigated to from every interactive page)
+  - Use of better headings to indicate where the user is within the application
+- Increase motivational messages rather than constant negative messages
+- Better use of icons to dictate different features and functionality
+
+- Adding accents and colours to different buttons to indicate that they can be interacted with (e.g. adding colour to buttons for add/search etc..)
+- Need for dynamic changing of session pages which will change the title of the
+- Addition of starting a session from the home page as well as from the friend&#39;s page
+
+Starting with the SUS evaluation, the average SUS score is 62.91666667.
+<img src="https://cdn.discordapp.com/attachments/899510921993531422/899532046760824852/sus_eval.png" width="200"/>
+<img src="https://cdn.discordapp.com/attachments/899510921993531422/899532092914958356/sus.png" width="200"/>
