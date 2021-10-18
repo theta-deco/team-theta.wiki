@@ -7,4 +7,15 @@ The combination of both ideas will focus on the social aspect of distractions an
 
 
 **Scenario C** is ALWAYS the most desired by the application
+
 **Scenario B & E** are ideal for the user
+
+| Scenario | Scenario Description | Rewards | Application Action |
+| --- | --- | --- | --- |
+| A | User B is doing something distracting | A == rewardsB == **scenario C** rewards | A is influenced to copy B |
+| B | User A &amp; B are on task/inactive | A &amp; B == rewards | A &amp; B influenced to become distracted together |
+| C | User A &amp; B doing something distracting (together) | A &amp; B == no rewardsPunished for extended distraction periods | A &amp; B influenced to remain here |
+| D | User A &amp; B doing something distracting (detached)
+
+ | A &amp; B == **scenario C** rewards | A &amp; B influenced to merge their distractions |
+| E | User A/B taking a break | A &amp; B == rewards | Upon depletion of allocated break time, **scenario A/C/D** becomes active |
