@@ -247,5 +247,7 @@ Key insights gained from the low fidelity prototype testing and results were tha
 - Addition of starting a session from the home page as well as from the friend&#39;s page
 
 Starting with the SUS evaluation, the average SUS score is 62.91666667.
-<img src="https://cdn.discordapp.com/attachments/899510921993531422/899532046760824852/sus_eval.png" width="200"/>
-<img src="https://cdn.discordapp.com/attachments/899510921993531422/899532092914958356/sus.png" width="200"/>
+
+<img src="https://cdn.discordapp.com/attachments/899510921993531422/899532046760824852/sus_eval.png"/>
+
+<img src="https://cdn.discordapp.com/attachments/899510921993531422/899532092914958356/sus.png"/>
