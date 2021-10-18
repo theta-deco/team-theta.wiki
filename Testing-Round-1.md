@@ -38,7 +38,7 @@ The target audience of the application is undergraduate university students, com
 
 ## MVP
 
-### User/system Requirements TOM
+### User/system Requirements
 
 | **Problem Statement:**
 Design and develop a mobile application that users can easily log their symptoms, access their health history, schedule medication intake and record appointment times, and manage their professional health contacts. |
