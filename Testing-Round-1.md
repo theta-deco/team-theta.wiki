@@ -1,5 +1,3 @@
-<img src="https://cdn.discordapp.com/attachments/885344500262764574/899510748009598996/metroid_bread.png" width="200">
-
 ## Introduction
 During part B research was conducted via 
 We then had ____2 concepts in contention_____
@@ -112,13 +110,10 @@ Interviewee E
 - Hasn&#39;t tried any apps to reduce distractions
 - Values relaxation very highly (reading, likes bed, playing games, escaping from work)
 
-###
-
-
 ## Wireframes
 
 ### List of MVP features
-
+<img src="https://cdn.discordapp.com/attachments/899510921993531422/899520321147793448/1NVzETO3ZuwlbJUh-ExnwI3woayj8clkJYJgrAyK60gIrwjxgRyx4IMu1bNFCiA.png"/>
 
 ### Wireframes 1
 
