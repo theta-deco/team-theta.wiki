@@ -10,31 +10,33 @@ Testing round 2 was where the medium fidelity prototype was created. The prototy
 
 Development in testing round 2 is when features were implemented into the app. In this time implementations were functional but not necessarily ideal or usable for user interaction. As the deadline was approaching for the app, more efforts in the team were focused on creating it.
 
-![](RackMultipart20211018-4-x5qbtq_html_95fb0cd45f2a35c7.png)
+<img src=""/>
 
 To code all the social features of the app, the database was needed. This took some time since no group members had familiarity with using firebase before, and most online sources had old information on how to use firebase - it was recently updated.
 
-![](RackMultipart20211018-4-x5qbtq_html_44e63fab175b6f3a.png) ![](RackMultipart20211018-4-x5qbtq_html_14542e8eb78f23a0.png)
+<img src=""/>
 
-With firebase set up, adding a login and signup was easy enough, which checks for a valid email and a password of at least 6 characters in length. ![](RackMultipart20211018-4-x5qbtq_html_b2f3eba354a8044c.png)
+With firebase set up, adding a login and signup was easy enough, which checks for a valid email and a password of at least 6 characters in length. 
 
-![](RackMultipart20211018-4-x5qbtq_html_688f55d8c9b2590f.png)
+<img src=""/>
+
+<img src="https://cdn.discordapp.com/attachments/899510921993531422/899532524525617222/dev_4.png"/>
 
 Adding functionality for custom usage of the database was harder, and this was tested by adding something simple which just shows the username of whoever is using the app.
 
-![](RackMultipart20211018-4-x5qbtq_html_7d632d57fd7f6e98.png)
+<img src="" />
 
 A sample friend object was created which was then used to generate friends of a user in a list.
 
-![](RackMultipart20211018-4-x5qbtq_html_9d8a4c47915ec459.png)
+<img src="" />
 
 The objects were edited more to allow adding friends.
 
-![](RackMultipart20211018-4-x5qbtq_html_810d9613b098329c.png)
+<img src="" />
 
 All the incomplete functionality was put together in an overlay somewhat similar to what is planned to be in the final prototype. As seen in the image, the implementation is still lacking search functionality and the overlay shouldn&#39;t have a start button since overlay is only for adding friends, however the functionality worked, which is what was focused on at that time.
 
-![](RackMultipart20211018-4-x5qbtq_html_3a6f2b77d5547e85.png)
+<img src="" />
 
 Also before finishing the medium fidelity prototype, a little bit of styling was added by group members who were not familiar with how to code with the more advanced aspects of the app, leaving members who had been involved since the start focused on adding functionality.
 
