@@ -253,3 +253,33 @@ Starting with the SUS evaluation, the average SUS score is 62.91666667.
 By comparing the score to this chart, we can see this corresponds to a C, which means there is still a lot of improvement to be made to the app for usability as only As are accepted in practice.
 
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/899532092914958356/sus.png"/>
+
+Question with the lowest score is: I think that I would like to use this system frequently.
+
+Only 1 user agreed they might use it frequently. This result can be explained from users that realised they might only use the app for a bit of information, users that disliked some aspect of the app greatly (e.g. language), users that had some troubles due to usability issues, or any other problems.
+
+Other low scores were probably associated with the same problems identified through think-aloud and questions (learnability issues, and the app being cumbersome), and no problems were thought so bad that any user would ever need the support of a technical person. Otherwise, users gave scores which showed minor inconsistency, which was not addressed anywhere in the think-aloud or questions.
+
+Since multiple users expressed dissatisfaction at the negative language, switching to encouraging language will be tested in the next round. This should also encourage behaviour change better due to better adherence to persuasive design principles, but it is expected to combat FOMO worse and create a different social situation.
+
+Users navigated the app easily, but they were frequently confused due to poor signifiers. This was obvious from the actions and words of users during user testing, for example a user mistook the add friend button for starting a session, users were confused by the dots on the bottom of the page, and a user &quot;needed the design to be a bit more obvious.&quot;
+
+Users did not understand the distraction scores given in the friends list. A user mentioned this during their tasks, and another mentioned this during the interview questions; &quot;I don&#39;t know if that number, like the 100 means that they are 100% the worst person i&#39;ve ever met or for means they are 100% dedicated to their studies.&quot;
+
+Users did like the social and competitive aspect of the concept, being able to study with a friend and get a score. This should be used more, but a user also mentioned that the app could be used for very &quot;domineering&quot; purposes in the workplace.
+
+Otherwise, users showed no desire for music integration, although it could be included, and blue was associated with both distractions and focus, and a hypnotising/flowing pattern associated with focus.
+
+## Development
+
+Before starting with coding the app, we considered various tools to create the app before deciding to use dart and flutter as the prototype architecture. This is because they are designed to facilitate quick and easy creation of apps for multiple mobile phone platforms. This is ideal as the app is designed to be put on mobile phones.
+
+For the online aspects we&#39;re using firebase for database functionality since it has seamless integration with flutter, is always online and is free during development.
+
+![](RackMultipart20211018-4-x5qbtq_html_910e1b5f0c6bb82d.png)
+
+To start with development early, we had 2 team members start creating the app while the rest of the team focused on other aspects of the project. This was the first working page created which had nothing but a button which increments a number.
+
+![](RackMultipart20211018-4-x5qbtq_html_b87a4c2979b6ce9b.png)
+
+Additionally in the time before moving on to testing round 2, pages were starting to be created. This had a few issues such as what is above, where the top and bottom bars were duplicated every time a page was clicked, but these issues were quickly fixed.
