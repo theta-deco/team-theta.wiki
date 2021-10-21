@@ -59,8 +59,8 @@ At this stage, the application was hard to understand both in concept and conten
 These wireframes were then used to create a cohesive image of how the application should work. The main ideas that were discussed were how the main interaction will be structured, how to encourage/discourage users and how navigation should work considering the app will be on a phone. We also found out what we didn't know, for example how breaks should work since research suggests that breaks are important for ideal workflow.
 
 ## Sprint 2
-This sprint contained a very discrete split between the design- and development-focussed members, as further research was required, however the planned timeline insisted that development begin.
-After eliciting required features through the wireframes produced, testing conducted and feedback recieved in Sprint 1, the team began development of the live application.
+This sprint contained a very discrete split between the design- and development-focused members, as further research was required, however the planned timeline insisted that development begin.
+After eliciting required features through the wireframes produced, testing conducted and feedback received in Sprint 1, the team began development of the live application.
 Throughout this stage, the intention was not to produce a usable product, rather to provide time for the team to understand the frameworks to be used and produce a skeleton which contained only core functionalities.
 
 ### App Development
@@ -92,9 +92,21 @@ With this progress in mind, the [User Testing Plan](https://github.com/theta-dec
 
 ## Sprint 3 (Final Design/Development) (Justify/Purpose).
 
-- Explore feedback from previous fidelity key insights.
-- Create application aesthetics for both positive/negative versions.
-- Test ALL functionality within XD design.
+Sprint three for designers consisted of applying key insights, generating aesthetics and fleshing out functionality to create a high fidelity design prototype. Developers were tasked with creating a live interactive user interface that was mobile as well as integrating core functionality of the web application.
+
+Key insights were compiled and reviewed with a focus on resolving user paint points. It was clear from the feedback that updates were required to the main navigation and iconography within the app. The bottom navigation was updated with this in mind with secondary functionality being reserved for the top of the page.
+https://cdn.discordapp.com/attachments/899510921993531422/900663331701026836/Friends_2.png
+https://cdn.discordapp.com/attachments/899510921993531422/900663343654780938/Friends_6.png
+
+In addition to usability improvements, the aesthetic of the app was created. A blue colour scheme was chosen with retro-style drop shadows for UI materials. This was based around an interview response where a participant said they found blue in particular to represent focus.
+
+https://cdn.discordapp.com/attachments/877710697776160768/900664620589666324/Login_Page_1.png
+https://cdn.discordapp.com/attachments/899510921993531422/900664813787701288/Session_ongoing_2_2.png
+
+Finally, all functionality was created within Adobe XD and can be viewed from the link below.
+
+
+
 - Live user interface that was interactive and mobile.  
 [View the Positive Prototype](https://xd.adobe.com/view/562ab8db-e7c7-4ab4-893f-fee466e882ba-0379/) and some additional [Language Choices](https://xd.adobe.com/view/e1a73e99-5452-4861-94a0-a4baaf637b96-b4f4/)  
 [View the Negative Prototype](https://xd.adobe.com/view/bf7a01b6-6cf9-42cc-a31b-ebed7a0de554-ea29/) and some additional [Language Choices](https://xd.adobe.com/view/46e4f81b-4e3e-46d1-ac1b-cac3ed04d903-13b7/)  
