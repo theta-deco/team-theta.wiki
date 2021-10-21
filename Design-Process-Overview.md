@@ -27,6 +27,11 @@ The target audience of the application is undergraduate university students betw
 
 ## Sprint 1 (Wireframes) (Purpose/Link to Problem).
 
+- We wanted to have three people do wireframes to have multiple thought processes on what could be created for the app.
+- Wanted to give the developers a visualisation to get everyone on the same page.
+- Lead into a low fidelity prototype.
+
+
 Firstly we identified the MVP features of the application. 
 ![](https://cdn.discordapp.com/attachments/899510921993531422/899520321147793448/1NVzETO3ZuwlbJUh-ExnwI3woayj8clkJYJgrAyK60gIrwjxgRyx4IMu1bNFCiA.png)
 
@@ -53,4 +58,14 @@ At this stage, the application was hard to understand both in concept and conten
 
 ## Sprint 2 (Low) (Justify/Purpose).
 
+- Test main user journey functionality and usability in a simple prototype.
+- Wanted to receive feedback on the concept of positive/negative language.
+- Provided developers a starting point for core app functionality.
+- Created user testing plan. Feedback used in Final design.
+
 ## Sprint 3 (Final Design/Development) (Justify/Purpose).
+
+- Explore feedback from previous fidelity key insights.
+- Create application aesthetics for both positive/negative versions.
+- Test ALL functionality within XD design.
+- Live user interface that was interactive and mobile.
