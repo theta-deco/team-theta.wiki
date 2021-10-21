@@ -108,7 +108,7 @@ In addition to usability improvements, the aesthetic of the app was created. A b
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/900664813787701288/Session_ongoing_2_2.png" width="200"/>
 
 #### Phase 3: Functionality
-Finally, all functionality was created within Adobe XD and can be viewed from the link below.
+Finally, all functionality was created within Adobe XD and can be viewed from the link below. The focus was to allow the user to simulate adding friends, starting a session and receiving notifications. Secondary functionality such as logging in and viewing your profile was also created. The main purpose of creating an interactive prototype was to assist the developers in creating accurate functionality for the application that met the users needs. The developers were able to take the simulated functionality and implement it into the mobile application.
 
 Med/high Prototype B: https://xd.adobe.com/view/bf7a01b6-6cf9-42cc-a31b-ebed7a0de554-ea29/
 
