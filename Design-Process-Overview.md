@@ -69,6 +69,8 @@ At this stage, the application was hard to understand both in concept and conten
 - Create application aesthetics for both positive/negative versions.
 - Test ALL functionality within XD design.
 - Live user interface that was interactive and mobile.
+[View the Positive Prototype](https://xd.adobe.com/view/562ab8db-e7c7-4ab4-893f-fee466e882ba-0379/) and some additional [Language Choices](https://xd.adobe.com/view/e1a73e99-5452-4861-94a0-a4baaf637b96-b4f4/)
+[View the Negative Prototype](https://xd.adobe.com/view/bf7a01b6-6cf9-42cc-a31b-ebed7a0de554-ea29/) and some additional [Language Choices](https://xd.adobe.com/view/46e4f81b-4e3e-46d1-ac1b-cac3ed04d903-13b7/)
 
 ## Future Plan
 During the trade show the following questions were proposed to our group:
