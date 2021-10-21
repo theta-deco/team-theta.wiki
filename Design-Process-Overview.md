@@ -85,5 +85,5 @@ Using the questions proposed from tutors during the tradeshow, we will consider 
 - How toggling between prototype A & B work for users in the future
   - Consider the possibility of implementing an algorithm for the future
   - Algorithm could start with the positive mode and the more distracted they are the move likely them are to have their type changed to the negative prototype
-- Word phases to use within the app and how they are received by users
+- Word phases to use within the app and how they are received by users (e.g. notification messages that pop up when a friend is distracted e.g. *"hey, haven't you been focusing long enough? Check out ___ with your friend!"*)
   - Could do more A/B testing to gage prototype effectiveness
