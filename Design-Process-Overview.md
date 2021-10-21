@@ -63,22 +63,27 @@ This sprint contained a very discrete split between the design- and development-
 After eliciting required features through the wireframes produced, testing conducted and feedback recieved in Sprint 1, the team began development of the live application.
 Throughout this stage, the intention was not to produce a usable product, rather to provide time for the team to understand the frameworks to be used and produce a skeleton which contained only core functionalities.
 
-### Phase 1: Skeleton
+### App Development
+#### Phase 1: Skeleton
 Getting a foot in the door is always the most difficult aspect of beginning a new project, so to get started we developed a simple authentication system and placed some widgets around the screen to help us develop an understanding of the environment.  
 ![](https://cdn.discordapp.com/attachments/899510921993531422/899532524525617222/dev_4.png)
 ![](https://cdn.discordapp.com/attachments/899510921993531422/899532525775499274/dev_5.png)
 
-### Phase 2: Database Interaction
+#### Phase 2: Database Interaction
 After establishing this skeleton, we began filling it with components that could display live database information. While not the most considered approach was taken to develop these in terms of design and intractability, the core functionality existed which allowed for minor testing.  
 ![](https://cdn.discordapp.com/attachments/899510921993531422/899532530489896970/dev_8.png)
 ![](https://cdn.discordapp.com/attachments/899510921993531422/899532532759015474/dev_9.png)
 
-### Phase 3: UX Styling
+#### Phase 3: UX Styling
 Finally, we made some more UX focused changes to the layout of the application with new; styles, popups and button appearances  
 ![](https://cdn.discordapp.com/attachments/899510921993531422/899532535300780062/dev_10.png)
 ![](https://cdn.discordapp.com/attachments/899510921993531422/899532535653101568/dev_11.png)
 
-Meanwhile, the design-focussed members of the team researched alternative language and design choices that could be used to either positively motivate or negatively guilt users into improving their behaviours. 
+### Alternative Language
+While this development progressed, the design-focused members of the team further researched alternative language and design choices that could be used to either positively motivate or negatively guilt users into improving their behaviours. Extremely positive feedback was received on this topic, setting in stone the concept of having a modular application that would adapt its language style depending on the habits of the individual user. This was out-of-scope for development at the time, so we instead made a plan for how this functionality should appear to users, for the development team to produce in the final sprint.
+
+### User Testing Plan
+With this progress in mind, the [User Testing Plan](https://github.com/theta-deco/team-theta/wiki/Testing-Round-2#user-testing-plan) was improved and adapted to the decided upon design from Sprint 1, particularly integrating more questions about positive/negative language concept thoughts, the ability for the app to be used socially, as well as UX issues.
 
 - Test main user journey functionality and usability in a simple prototype.
 - Wanted to receive feedback on the concept of positive/negative language.
