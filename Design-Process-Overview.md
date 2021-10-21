@@ -92,19 +92,22 @@ With this progress in mind, the [User Testing Plan](https://github.com/theta-dec
 
 ## Sprint 3 (Final Design/Development) (Justify/Purpose).
 
+### Design Process
 Sprint three for designers consisted of applying key insights, generating aesthetics and fleshing out functionality to create a high fidelity design prototype. Developers were tasked with creating a live interactive user interface that was mobile as well as integrating core functionality of the web application.
 
+**Phase 1**
 Key insights were compiled and reviewed with a focus on resolving user paint points. It was clear from the feedback that updates were required to the main navigation and iconography within the app. The bottom navigation was updated with this in mind with secondary functionality being reserved for the top of the page.
 
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/900663331701026836/Friends_2.png" width="200"/>
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/900663343654780938/Friends_6.png" width="200"/>
 
+**Phase 2**
 In addition to usability improvements, the aesthetic of the app was created. A blue colour scheme was chosen with retro-style drop shadows for UI materials. This was based around an interview response where a participant said they found blue in particular to represent focus.
 
 <img src="https://cdn.discordapp.com/attachments/877710697776160768/900664620589666324/Login_Page_1.png" width="200"/>
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/900664813787701288/Session_ongoing_2_2.png" width="200"/>
 
-
+**Phase 3**
 Finally, all functionality was created within Adobe XD and can be viewed from the link below.
 
 
