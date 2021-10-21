@@ -111,6 +111,7 @@ In addition to usability improvements, the aesthetic of the app was created. A b
 Finally, all functionality was created within Adobe XD and can be viewed from the link below.
 
 Med/high Prototype B: https://xd.adobe.com/view/bf7a01b6-6cf9-42cc-a31b-ebed7a0de554-ea29/
+
 Med/high Prototype A: https://xd.adobe.com/view/562ab8db-e7c7-4ab4-893f-fee466e882ba-0379/
 
 ### Development Process
