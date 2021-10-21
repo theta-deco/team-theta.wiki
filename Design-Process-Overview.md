@@ -77,7 +77,7 @@ After establishing this skeleton, we began filling it with components that could
 #### Phase 3: UX Styling
 Finally, we made some more UX focused changes to the layout of the application with new; styles, popups and button appearances.  
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/899532535300780062/dev_10.png" width="300"/>
-<img src="https://cdn.discordapp.com/attachments/899510921993531422/899532535653101568/dev_11.png" width="600"/>
+<img src="https://cdn.discordapp.com/attachments/899510921993531422/899532535653101568/dev_11.png" width="450"/>
 
 ### Alternative Language
 While this development progressed, the design-focused members of the team further researched alternative language and design choices that could be used to either positively motivate or negatively guilt users into improving their behaviours. Extremely positive feedback was received on this topic, setting in stone the concept of having a modular application that would adapt its language style depending on the habits of the individual user. This was out-of-scope for development at the time, so we instead made a plan for how this functionality should appear to users, for the development team to produce in the final sprint.
