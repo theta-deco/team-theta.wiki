@@ -16,7 +16,11 @@ Reference in any style, but be consistent.
 # Brochure
 ![](https://cdn.discordapp.com/attachments/899510921993531422/900548589544157204/Team_Theta_A5_brochure_FINAL.png)
 
-## Identified Problem Space (How/Why we chose this).
+## Identified Problem Space.
+Initial research via Interviews with the general public and literature reviews around distractions were conducted to narrow down our problem space. Interviewees were found to frequently distract themselves on mobile applications like YouTube, Snapchat, Messenger, Reddit, and TikTok. Literature reviews revealed distractions decrease productivity and increase mental fatigue. The problem space we focused on is mobile distractions in the workspace.  
+
+## Defined Audience.
+The target audience of the application is undergraduate university students between the ages of 18 – 30. Who have a daily screen time over 6 hours. Interviews revealed that this demographic, generally in their first stages of self-management, have poor time management, organisation skills, impulse control, and focus. Therefore, an application to solve or bring awareness to the distraction’s domain would have a large impact on those in their first stages of self-management.
 
 ## Sprint 1 (Wireframes) (Purpose/Link to Problem).
 
