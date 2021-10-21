@@ -16,6 +16,9 @@ Reference in any style, but be consistent.
 # Brochure
 ![](https://cdn.discordapp.com/attachments/899510921993531422/900548589544157204/Team_Theta_A5_brochure_FINAL.png)
 
+# Kickstarter Video
+[Video Link](https://youtu.be/kTgym0r-jWI)
+
 ## Identified Problem Space.
 Initial research via Interviews with the general public and literature reviews around distractions were conducted to narrow down our problem space. Interviewees were found to frequently distract themselves on mobile applications like YouTube, Snapchat, Messenger, Reddit, and TikTok. Literature reviews revealed distractions decrease productivity and increase mental fatigue. The problem space we focused on is mobile distractions in the workspace.  
 
