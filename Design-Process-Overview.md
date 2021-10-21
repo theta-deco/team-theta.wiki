@@ -71,17 +71,16 @@ At this stage, the application was hard to understand both in concept and conten
 - Live user interface that was interactive and mobile.
 
 ## Future Plan
-Do you choose as a user which version of the prototype you want?
+During the trade show the following questions were proposed to our group:
 
-Did you look at a resource to determine what was positive and negative language.
+- Do you choose as a user which version of the prototype you want?
+- Did you look at a resource to determine what was positive and negative language.
+- What user experience issues did you notice when testing the app.
+- How would the app work in emergency situations?
 
-What user experience issues did you notice when testing the app.
+It was also noted that tutors needed more affirmation on how the interaction works. Needed to explain that you would set up the session outside the app and track it using it.
 
-Tutors needed more affirmation on how the interaction works. Needed to explain that you would set up the session outside the app and track it using it.
 
-How would the app work in emergency situations?
-
-- questions posed from Trade snow
 - UX problems identified from user testing 
   - could do another round of user testing 
 - How does toggling between prototype A & B work for users in the future
