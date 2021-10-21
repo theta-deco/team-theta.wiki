@@ -81,7 +81,6 @@ Tutors needed more affirmation on how the interaction works. Needed to explain t
 
 How would the app work in emergency situations?
 
-
 - questions posed from Trade snow
 - UX problems identified from user testing 
   - could do another round of user testing 
