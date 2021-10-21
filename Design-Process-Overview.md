@@ -16,10 +16,10 @@ Reference in any style, but be consistent.
 # Brochure
 ![](https://cdn.discordapp.com/attachments/899510921993531422/900548589544157204/Team_Theta_A5_brochure_FINAL.png)
 
-##Identified Problem Space (How/Why we chose this).
+## Identified Problem Space (How/Why we chose this).
 
-##Sprint 1 (Wireframes) (Purpose/Link to Problem).
+## Sprint 1 (Wireframes) (Purpose/Link to Problem).
 
-##Sprint 2 (Low) (Justify/Purpose).
+## Sprint 2 (Low) (Justify/Purpose).
 
-##Sprint 3 (Final Design/Development) (Justify/Purpose).
+## Sprint 3 (Final Design/Development) (Justify/Purpose).
