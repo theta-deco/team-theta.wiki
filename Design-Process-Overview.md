@@ -27,6 +27,9 @@ The target audience of the application is undergraduate university students betw
 
 ## Sprint 1 (Wireframes) (Purpose/Link to Problem).
 
+Firstly we identified the MVP features of the application. 
+
+
 ## Sprint 2 (Low) (Justify/Purpose).
 
 ## Sprint 3 (Final Design/Development) (Justify/Purpose).
