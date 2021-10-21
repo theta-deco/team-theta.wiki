@@ -28,7 +28,7 @@ The target audience of the application is undergraduate university students betw
 ## Sprint 1 (Wireframes) (Purpose/Link to Problem).
 
 Firstly we identified the MVP features of the application. 
-
+![](https://cdn.discordapp.com/attachments/899510921993531422/899520321147793448/1NVzETO3ZuwlbJUh-ExnwI3woayj8clkJYJgrAyK60gIrwjxgRyx4IMu1bNFCiA.png)
 
 ## Sprint 2 (Low) (Justify/Purpose).
 
