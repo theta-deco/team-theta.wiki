@@ -1,4 +1,7 @@
 # Design Process Overview
+- [Design Process Overview](https://github.com/theta-deco/team-theta/wiki/Design-Process-Overview)
+- [Sprint 1 - User testing plan](https://github.com/theta-deco/team-theta/wiki/User-Testing-Plan-1)
+
 # Table of Contents
 - [Introduction](https://github.com/theta-deco/team-theta/wiki/Introduction)
 - [Testing round 1](https://github.com/theta-deco/team-theta/wiki/Testing-Round-1)
