@@ -56,6 +56,8 @@ At this stage, the application was hard to understand both in concept and conten
 <img src="https://cdn.discordapp.com/attachments/899530966870142999/899531012361568357/333.png" width="200"/>
 <img src="https://cdn.discordapp.com/attachments/899530966870142999/899531013871521792/444.png" width="200"/>
 
+The wireframes were useful to create a cohesive image of the app from a list of features. The main ideas gathered were an idea of how the main interaction will be structured, an idea of how to encourage/discourage users and how navigation should work considering the app will be on a phone. We also found out what we didn't know and discussed that, for example how breaks should work since research suggests that breaks are important for ideal workflow.
+
 ## Sprint 2 (Low) (Justify/Purpose).
 
 - Test main user journey functionality and usability in a simple prototype.
