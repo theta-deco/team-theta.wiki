@@ -80,12 +80,10 @@ During the trade show the following questions were proposed to our group:
 
 It was also noted that tutors needed more affirmation on how the interaction works. Needed to explain that you would set up the session outside the app and track it using it.
 
-
-- UX problems identified from user testing 
-  - could do another round of user testing 
-- How does toggling between prototype A & B work for users in the future
-  - Algorithm for the future?
-  - start with positive and the more distracted they are the move likely them are to have their type changed to the negative prototype
-- Phases to use within the app and How they are received by users
-- Could do more
-A/B testily to gage prototype effectiveness
+Using the questions proposed from tutors during the tradeshow, we will consider the following for future iterations involving our prototype:
+- Identifying more UX problems from user testing, this could be achieved by doing another round of user testing 
+- How toggling between prototype A & B work for users in the future
+  - Consider the possibility of implementing an algorithm for the future
+  - Algorithm could start with the positive mode and the more distracted they are the move likely them are to have their type changed to the negative prototype
+- Word phases to use within the app and how they are received by users
+  - Could do more A/B testing to gage prototype effectiveness
