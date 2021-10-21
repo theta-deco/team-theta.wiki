@@ -69,3 +69,25 @@ At this stage, the application was hard to understand both in concept and conten
 - Create application aesthetics for both positive/negative versions.
 - Test ALL functionality within XD design.
 - Live user interface that was interactive and mobile.
+
+## Future Plan
+Do you choose as a user which version of the prototype you want?
+
+Did you look at a resource to determine what was positive and negative language.
+
+What user experience issues did you notice when testing the app.
+
+Tutors needed more affirmation on how the interaction works. Needed to explain that you would set up the session outside the app and track it using it.
+
+How would the app work in emergency situations?
+
+
+- questions posed from Trade snow
+- UX problems identified from user testing 
+  - could do another round of user testing 
+- How does toggling between prototype A & B work for users in the future
+  - Algorithm for the future?
+  - start with positive and the more distracted they are the move likely them are to have their type changed to the negative prototype
+- Phases to use within the app and How they are received by users
+- Could do more
+A/B testily to gage prototype effectiveness
