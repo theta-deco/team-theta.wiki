@@ -88,16 +88,11 @@ Finally, we made some more UX focused changes to the layout of the application w
 #### Main Interaction Diagram
 
 ### User Testing Plan
-We wanted to test the main user journey functionality and usability, and wanted to receive feedback on the concept of positive/negative language. Please see:
-- [Sprint 2 - User testing plan](https://github.com/theta-deco/team-theta/wiki/User-Testing-Plan-Low-Fidelity)
-- [Sprint 2 - User testing outcomes](https://github.com/theta-deco/team-theta/wiki/User-Testing-Outcomes-Low-Fidelity)
+User testing focused on the following aspects:
+1. testing the main user journey functionality and usability
+2. testing the concept of positive/negative language.
 
-With this progress in mind, the [User Testing Plan](https://github.com/theta-deco/team-theta/wiki/Testing-Round-2#user-testing-plan) was improved and adapted to the decided upon design from Sprint 1, particularly integrating more questions about positive/negative language concept thoughts, the ability for the app to be used socially, as well as UX issues.
-
-- Test main user journey functionality and usability in a simple prototype.
-- Wanted to receive feedback on the concept of positive/negative language.
-- Provided developers a starting point for core app functionality.
-- Created user testing plan. Feedback used in Final design.
+Please see [Sprint 2 - User testing plan](https://github.com/theta-deco/team-theta/wiki/User-Testing-Plan-Low-Fidelity) and [Sprint 2 - User testing outcomes](https://github.com/theta-deco/team-theta/wiki/User-Testing-Outcomes-Low-Fidelity) to see our process and outcomes.
 
 ### Next Steps
 During the second round of Stand-ups, extremely positive feedback was received on this topic, setting in stone the concept of having a modular application that would adapt its language style depending on the habits of the individual user.  
