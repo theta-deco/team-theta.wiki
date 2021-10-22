@@ -1,4 +1,4 @@
-#Key Insights
+## Key Insights Condensed
 Key insights gained from the wireframes created could be broken down into lists of potential and possible considerations for future prototypes, which all fit within subcategories, these being: main interactions, navigation, social aspects and future considerations. 
 
 In terms of the main interactions we wanted to include, setting a timer, adding/selecting friends and keeping buttons large to indicate that they were primary actions that could be interacted with. As we wanted our application to maintain retention of users to show the effects and bring awareness to distractions, we wanted to include messages that would compliment certain times within the users’ countdown to either discourage/encourage them to keep using the application. 
@@ -9,7 +9,7 @@ With navigation considerations, we wanted to keep the use of the three main page
 
 Future interactions we wanted to possibly implement setting breaks as previous research indicated that taking breaks between large amounts of work was more ideal for workflow and thinking. To do this, we needed to determine the best approach to how the break time would be initially displayed (e.g. manual labour, algorithm that changes according to previous sessions).
 
-#Raw Notes
+## Raw Notes
 Main Interaction
 * Big start button
 * Choose friend (local QR code vs online)
