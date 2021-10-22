@@ -1,6 +1,7 @@
 # Design Process Overview
 - [Design Process Overview](https://github.com/theta-deco/team-theta/wiki/Design-Process-Overview)
 - [Gantt Chart](https://github.com/theta-deco/team-theta/wiki/Gantt-Chart)
+- [Initial Research - Literature Reviews](https://github.com/theta-deco/team-theta/wiki/Literature-Reviews)
 - [Initial Research - Interview Plan](https://github.com/theta-deco/team-theta/wiki/Initial-Research-Interview-plan)
 - [Initial Research - Interview Outcomes](https://github.com/theta-deco/team-theta/wiki/Initial-Research-Interview-Outcomes)
 - [Sprint 1 - Wireframes Key Insights](https://github.com/theta-deco/team-theta/wiki/Key-Insights-From-Wireframes)
