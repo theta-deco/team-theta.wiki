@@ -15,17 +15,14 @@ The target audience of the application is undergraduate university students betw
 
 ## Sprint 1
 
-- We wanted to have three people do wireframes to have multiple thought processes on what could be created for the app.
-- Wanted to give the developers a visualisation to get everyone on the same page.
-- Lead into a low fidelity prototype.
-
+### MVP
 
 Firstly we identified the MVP features of the application. 
 ![](https://cdn.discordapp.com/attachments/899510921993531422/899520321147793448/1NVzETO3ZuwlbJUh-ExnwI3woayj8clkJYJgrAyK60gIrwjxgRyx4IMu1bNFCiA.png)
 
-At this stage, the application was hard to understand both in concept and content. We created 3 seperate wireframes to visualise how the application might look and the main interactions. 
-
 ### Wireframes
+At this stage, the application was hard to understand both in concept and content. We created 3 seperate wireframes to visualise how the application might look and the main interactions. These wireframes were then used to create a cohesive image of how the application should work.
+
 **Homepage**
 
 <img src="https://cdn.discordapp.com/attachments/899530289058021457/899530345106509875/3.png" width="200"/>
@@ -51,9 +48,13 @@ At this stage, the application was hard to understand both in concept and conten
 <img src="https://cdn.discordapp.com/attachments/899530512249532426/899530556180692992/33.png" width="400"/>
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/899530967134371890/111.png" width="200"/>
 
+### Future Directions
+The main ideas that were discussed were how the main interaction will be structured, how to encourage/discourage users and how navigation should work considering the app will be on a phone. We had been researching on how to either solve distractions or bring awareness to the detriment distractions have within the workspace. However, the wireframes revealed that both aspects of the distractions domain could be investigated. It was at this stage that the two aims for the pair of prototypes was developed. 
 
+| Prototype A   | Prototype B   |
+| ------------- |-------------  |
+| col 3 is      | right-aligned |
 
-These wireframes were then used to create a cohesive image of how the application should work. The main ideas that were discussed were how the main interaction will be structured, how to encourage/discourage users and how navigation should work considering the app will be on a phone. We also found out what we didn't know, for example how breaks should work since research suggests that breaks are important for ideal workflow.
 
 ## Sprint 2
 This sprint contained a very discrete split between the design- and development-focused members, as further research was required, however the planned timeline insisted that development begin.
