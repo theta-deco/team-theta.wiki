@@ -1,15 +1,3 @@
-# Points to discuss
-- Conference poster & Promotional Material: link to this up front so we see it first;  
-- Link to the prototype, and instructions for how to deploy and use it, including any
-login credentials;  
-- Summary: what is the problem/opportunity space and how did you address it?  
-- Process: how did you tackle this problem? Use images and extended captions to  
-explain the design process and how your ideas evolved. Mention any limitations and
-relevant theory.  
-- Include a list of who did what in the project.  
-- Aim for no more than 1,000 words plus images. References not included in count.
-Reference in any style, but be consistent.  
-
 # Poster
 ![](https://cdn.discordapp.com/attachments/899510921993531422/900548558695059466/Team_Theta_A2_Poster_FINAL.png)
 
@@ -25,7 +13,7 @@ Initial research via Interviews with the general public and literature reviews a
 ## Defined Audience.
 The target audience of the application is undergraduate university students between the ages of 18 – 30. Who have a daily screen time over 6 hours. Interviews revealed that this demographic, generally in their first stages of self-management, have poor time management, organisation skills, impulse control, and focus. Therefore, an application to solve or bring awareness to the distraction’s domain would have a large impact on those in their first stages of self-management.
 
-## Sprint 1 (Wireframes) (Purpose/Link to Problem).
+## Sprint 1
 
 - We wanted to have three people do wireframes to have multiple thought processes on what could be created for the app.
 - Wanted to give the developers a visualisation to get everyone on the same page.
@@ -90,7 +78,7 @@ With this progress in mind, the [User Testing Plan](https://github.com/theta-dec
 - Provided developers a starting point for core app functionality.
 - Created user testing plan. Feedback used in Final design.
 
-## Sprint 3 (Final Design/Development) (Justify/Purpose).
+## Sprint 3
 
 ### Design Process
 Sprint three for designers consisted of applying key insights, generating aesthetics and fleshing out functionality to create a high fidelity design prototype. Developers were tasked with creating a live interactive user interface that was mobile as well as integrating core functionality of the web application.
