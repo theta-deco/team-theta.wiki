@@ -60,7 +60,7 @@ The second prototype aims to mitigate distracting behaviour through using positi
 
 
 ## Sprint 2
-This sprint contained a very discrete split between the design- and development-focused members, as further research was required, however the planned timeline insisted that development begin. After eliciting required features through the wireframes produced, testing conducted and feedback received in Sprint 1, the team began development of the live application. Throughout this stage, the intention was not to produce a usable product, rather to provide time for the team to understand the frameworks to be used and produce a skeleton which contained only core functionalities.
+This sprint contained a very discrete split between the design and development focused members, as further research was required, however the planned timeline insisted that development begin. After eliciting required features through the wireframes produced, testing conducted and feedback received in Sprint 1, the team began development of the live application. Throughout this stage, the intention was not to produce a usable product, rather to provide time for the team to understand the frameworks to be used and produce a skeleton which contained only core functionalities.
 
 ### App Development
 #### Phase 1: Skeleton
@@ -79,7 +79,8 @@ Finally, we made some more UX focused changes to the layout of the application w
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/899532535653101568/dev_11.png" width="450"/>
 
 ### App Design
-
+Low fi A: https://xd.adobe.com/view/46e4f81b-4e3e-46d1-ac1b-cac3ed04d903-13b7/
+Low Fi B: https://xd.adobe.com/view/e1a73e99-5452-4861-94a0-a4baaf637b96-b4f4/
 
 #### Alternative Language
 While this development progressed, the design-focused members of the team further researched alternative language and design choices that could be used to either positively motivate or negatively guilt users into improving their behaviours. Extremely positive feedback was received on this topic, setting in stone the concept of having a modular application that would adapt its language style depending on the habits of the individual user. This was out-of-scope for development at the time, so we instead made a plan for how this functionality should appear to users, for the development team to produce in the final sprint.
@@ -91,6 +92,9 @@ With this progress in mind, the [User Testing Plan](https://github.com/theta-dec
 - Wanted to receive feedback on the concept of positive/negative language.
 - Provided developers a starting point for core app functionality.
 - Created user testing plan. Feedback used in Final design.
+
+### Next Steps
+
 
 ## Sprint 3
 
