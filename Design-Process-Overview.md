@@ -155,17 +155,17 @@ The first point of interaction occurs through the Friend List page, making use o
 
 The user selects a potential session partner by tapping on a friend.
 
-<img src="images/friend_list.png" align="left" style="width:200px;" />
+<img src="https://raw.githubusercontent.com/wiki/theta-deco/team-theta/images/friend_list.png" align="left" width="200" />
 
 The user then selects the conditions for the session (i.e., duration, number of breaks)
 
-<img src="images/session_generation.png" alt="Create session" align="left" style="width:200px;" />
+<img src="https://raw.githubusercontent.com/wiki/theta-deco/team-theta/images/session_generation.png" alt="Create session" align="left" width="200" />
 
 ##### *Interim* Stage
 
 Waiting for the partner to accept that invitation.
 
-<img src="images\session_invitation_waiting.png" alt="Invitation Waiting for acceptance" align="left" style="width:200px;" /> <img src="images\session_invitation_received.png" alt="Received invitation" align="left" style="width:200px;" />
+<img src="https://raw.githubusercontent.com/wiki/theta-deco/team-theta/images/session_invitation_waiting.png" alt="Invitation Waiting for acceptance" align="left" width="200" /> <img src="https://raw.githubusercontent.com/wiki/theta-deco/team-theta/images/session_invitation_received.png" alt="Received invitation" align="left" width="200" />
 
 
 
@@ -185,8 +185,7 @@ Waiting for the partner to accept that invitation.
 
 ##### *Active* Session
 
-<img src="images\session_in_progress_light.png" alt="Active session - light" align="left" style="width:200px;" />
-<img src="images\session_in_progress_dark.png" alt="Active session - dark" align="left" style="width:200px;" />
+<img src="images\session_in_progress_light.png" alt="Active session - light" align="left" width="200" /><img src="images\session_in_progress_dark.png" alt="Active session - dark" align="left" width="200" />
 
 
 
@@ -210,8 +209,7 @@ Waiting for the partner to accept that invitation.
 
 The home page was populated with Cards, each of which hosted content responsive to recent activity of the User.
 
-<img src="images\home_page_light.png" alt="Home Page - light" align="left" style="width:200px;" />
-<img src="images\home_page.png" alt="Home Page - dark" align="left" style="width:200px;" />
+<img src="https://raw.githubusercontent.com/wiki/theta-deco/team-theta/images/home_page_light.png" alt="Home Page - light" align="left" width="200" /><img src="https://raw.githubusercontent.com/wiki/theta-deco/team-theta/images/home_page.png" alt="Home Page - dark" align="left" width="200" />
 
 
 
@@ -240,7 +238,7 @@ A profile page was created, which offered the user:
 - Configuration of app settings (e.g., Positive/Negative modes)
 - Personalising of details (e.g, providing a profile picture)
 
-<img src="images\profile_page.png" alt="Profile page" align="left" style="width:300px;" />
+<img src="https://raw.githubusercontent.com/wiki/theta-deco/team-theta/images/profile_page.png" alt="Profile page" align="left" width="300" />
 
 
 
