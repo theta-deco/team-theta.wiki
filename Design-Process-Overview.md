@@ -8,7 +8,7 @@
 [Video Link](https://youtu.be/kTgym0r-jWI)
 
 ## Identified Problem Space.
-Initial research via Interviews with the general public and literature reviews around distractions were conducted to narrow down our problem space. Interviewees were found to frequently distract themselves on mobile applications like YouTube, Snapchat, Messenger, Reddit, and TikTok. Literature reviews revealed distractions decrease productivity and increase mental fatigue. The problem space we focused on is mobile distractions in the workspace.  
+Initial research via Interviews with the general public and literature reviews around distractions were conducted to narrow down our problem space. Interviewees were found to frequently distract themselves on mobile applications like YouTube, Snapchat, Messenger, Reddit, and TikTok. Literature reviews revealed distractions decrease productivity and increase mental fatigue. The problem space we focused on is mobile distractions in the workspace. See [Initial Research - Literature Reviews](https://github.com/theta-deco/team-theta/wiki/Literature-Reviews) and[Initial Research - Interview Outcomes](https://github.com/theta-deco/team-theta/wiki/Initial-Research-Interview-Outcomes).
 
 ## Defined Audience.
 The target audience of the application is undergraduate university students between the ages of 18 – 30; who have a daily screen time over 6 hours. Interviews revealed that this demographic, generally in their first stages of self-management, have poor time management, organisation skills, impulse control, and focus. Therefore, an application to solve or bring awareness to the distraction’s domain would have a large impact on those in their first stages of self-management.
