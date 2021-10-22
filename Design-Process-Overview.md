@@ -25,29 +25,26 @@ Firstly we identified the MVP features of the application.
 
 At this stage, the application was hard to understand both in concept and content. We created 3 seperate wireframes to visualise how the application might look and the main interactions. 
 
-### Wireframes 1
+### Wireframes
 **Homepage**
-**Friends Page**
-**Statistics Page**
-**Session Page/s**
-
-<img src="https://cdn.discordapp.com/attachments/899510921993531422/899530288835751966/1.png" width="200"/>
-<img src="https://cdn.discordapp.com/attachments/899530289058021457/899530343768547328/2.png" width="200"/>
 <img src="https://cdn.discordapp.com/attachments/899530289058021457/899530345106509875/3.png" width="200"/>
+<img src="https://cdn.discordapp.com/attachments/899510921993531422/899530512044007474/11.png" width="400"/>
+<img src="https://cdn.discordapp.com/attachments/899530966870142999/899531012361568357/333.png" width="200"/>
+**Friends Page**
+<img src="https://cdn.discordapp.com/attachments/899510921993531422/899530288835751966/1.png" width="200"/>
+<img src="https://cdn.discordapp.com/attachments/899530512249532426/899530554507165746/22.png" width="200"/>
+<img src="https://cdn.discordapp.com/attachments/899530966870142999/899531009878536222/222.png" width="200"/>
+**Statistics Page**
 <img src="https://cdn.discordapp.com/attachments/899530289058021457/899530346067025941/4.png" width="200"/>
 <img src="https://cdn.discordapp.com/attachments/899530289058021457/899530347551813652/5.png" width="200"/>
-
-### Wireframes 2
-<img src="https://cdn.discordapp.com/attachments/899510921993531422/899530512044007474/11.png" width="400"/>
-<img src="https://cdn.discordapp.com/attachments/899530512249532426/899530554507165746/22.png" width="200"/>
-<img src="https://cdn.discordapp.com/attachments/899530512249532426/899530556180692992/33.png" width="400"/>
 <img src="https://cdn.discordapp.com/attachments/899530512249532426/899530622119329842/44.png" width="400"/>
-
-### Wireframes 3
-<img src="https://cdn.discordapp.com/attachments/899510921993531422/899530967134371890/111.png" width="200"/>
-<img src="https://cdn.discordapp.com/attachments/899530966870142999/899531009878536222/222.png" width="200"/>
-<img src="https://cdn.discordapp.com/attachments/899530966870142999/899531012361568357/333.png" width="200"/>
 <img src="https://cdn.discordapp.com/attachments/899530966870142999/899531013871521792/444.png" width="200"/>
+**Session Page**
+<img src="https://cdn.discordapp.com/attachments/899530289058021457/899530343768547328/2.png" width="200"/>
+<img src="https://cdn.discordapp.com/attachments/899530512249532426/899530556180692992/33.png" width="400"/>
+<img src="https://cdn.discordapp.com/attachments/899510921993531422/899530967134371890/111.png" width="200"/>
+
+
 
 These wireframes were then used to create a cohesive image of how the application should work. The main ideas that were discussed were how the main interaction will be structured, how to encourage/discourage users and how navigation should work considering the app will be on a phone. We also found out what we didn't know, for example how breaks should work since research suggests that breaks are important for ideal workflow.
 
