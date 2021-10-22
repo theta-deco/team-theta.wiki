@@ -52,7 +52,7 @@ At this stage, the application was hard to understand both in concept and conten
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/899530967134371890/111.png" height="400"/>
 
 ### Next Steps
-Two separate prototypes can be created by combining the initial research key insights and functionality outlined from the wireframes. 
+Two separate prototypes can be created by combining the initial research key insights and functionality outlined from the wireframes. See - [Sprint 1 - Wireframes Key Insights](https://github.com/theta-deco/team-theta/wiki/Key-Insights-From-Wireframes) for more information.
 
 The first prototype, aiming to bring awareness to the detriment distractions have on productivity, will use negative language to elicit a "fear of missing out". Over a period of time, it is expected that users will identify distractions and become aware of how they are negatively impacting their work ethic. This prototype will not function as a solution, but rather as an assistive tool. 
 
