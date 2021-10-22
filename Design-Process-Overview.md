@@ -60,7 +60,7 @@ The second prototype aims to mitigate distracting behaviour through using positi
 
 
 ## Sprint 2
-This sprint contained a discrete split between the design and development focused members, because further research was required, however the planned timeline insisted that development begin. After eliciting required features through the wireframes, testing was conducted and feedback received while team began development of the live application. Throughout this stage, the intention was not to produce a usable product, rather to provide time for the team to understand the frameworks to be used and produce a skeleton of the application.
+This sprint contained a discrete split between the design and development focused members, because further research was required, however the planned timeline insisted that development begin. After eliciting required features through the wireframes, the low fidelity design was created, testing was conducted and feedback received. Additionally, the team began development of the live application skeleton.
 
 ### App Development
 #### Phase 1: Skeleton
