@@ -1,3 +1,8 @@
+## Future Directions
+
+From these interviews the target audience, which was the general public, will be changed to undergraduate university students. The interviews revealed that this demographic, generally in their first stages of self-management, have poor time management, organisation skills, impulse control, and focus. Conversely, those who have more experience in a professional environment are able to recover from distractions more efficiently. Undergraduate university students prioritise high enjoyment activities such as participating in hobbies, non-work activities. Others, who have more experience in a professional environment, understand the importance of prioritising seemingly low enjoyment activities and completing important tasks first. An application to solve or bring awareness to the distractions domain would have a greater impact on those in their first stages of self-management. 
+
+## Key Insights
 Interviewee A
 * Phone distractions and social medias seem to be the biggest factors
 * Have problems starting/beginning work
