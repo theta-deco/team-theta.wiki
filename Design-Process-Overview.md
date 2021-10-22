@@ -37,7 +37,7 @@ At this stage, the application was hard to understand both in concept and conten
 
 **Statistics Page**
 
-<img src="https://cdn.discordapp.com/attachments/899530289058021457/899530346067025941/4.png" width="200"/>
+<img src="https://cdn.discordapp.com/attachments/899530289058021457/899530346067025941/4.png" height="200"/>
 <img src="https://cdn.discordapp.com/attachments/899530289058021457/899530347551813652/5.png" width="200"/>
 <img src="https://cdn.discordapp.com/attachments/899530512249532426/899530622119329842/44.png" width="400"/>
 <img src="https://cdn.discordapp.com/attachments/899530966870142999/899531013871521792/444.png" width="200"/>
