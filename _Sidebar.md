@@ -1,4 +1,5 @@
 # Ongoing Documentation
+- [Home](https://github.com/theta-deco/team-theta/wiki)
 - [Design Process Overview](https://github.com/theta-deco/team-theta/wiki/Design-Process-Overview)
 - [Gantt Chart](https://github.com/theta-deco/team-theta/wiki/Gantt-Chart)
 - [Initial Research - Literature Reviews](https://github.com/theta-deco/team-theta/wiki/Literature-Reviews)
