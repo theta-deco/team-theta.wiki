@@ -29,11 +29,13 @@ At this stage, the application was hard to understand both in concept and conten
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/899530512044007474/11.png" height="400"/>
 <img src="https://cdn.discordapp.com/attachments/899530966870142999/899531012361568357/333.png" height="400"/>
 
+
 **Friends Page**
 
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/899530288835751966/1.png" height="400"/>
 <img src="https://cdn.discordapp.com/attachments/899530512249532426/899530554507165746/22.png" height="400"/>
 <img src="https://cdn.discordapp.com/attachments/899530966870142999/899531009878536222/222.png" height="400"/>
+
 
 **Statistics Page**
 
@@ -41,6 +43,7 @@ At this stage, the application was hard to understand both in concept and conten
 <img src="https://cdn.discordapp.com/attachments/899530289058021457/899530347551813652/5.png" height="400"/>
 <img src="https://cdn.discordapp.com/attachments/899530512249532426/899530622119329842/44.png" height="400"/>
 <img src="https://cdn.discordapp.com/attachments/899530966870142999/899531013871521792/444.png" height="400"/>
+
 
 **Session Page**
 
