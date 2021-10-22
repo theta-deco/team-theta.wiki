@@ -134,7 +134,7 @@ High Fidelity Prototype B: https://xd.adobe.com/view/bf7a01b6-6cf9-42cc-a31b-ebe
 
 
 #### Main Interaction Diagram
-<img src="https://cdn.discordapp.com/attachments/899510921993531422/900980987142504508/Capture.PNG" width="450"/>
+<img src="https://cdn.discordapp.com/attachments/899510921993531422/900987799044493382/4.png"/>
 
 ### Development Process
 
