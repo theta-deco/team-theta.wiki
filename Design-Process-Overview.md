@@ -88,6 +88,9 @@ Low Fi B: https://xd.adobe.com/view/e1a73e99-5452-4861-94a0-a4baaf637b96-b4f4/
 
 
 ### User Testing Plan
+- [Sprint 2 - User testing plan](https://github.com/theta-deco/team-theta/wiki/User-Testing-Plan-Low-Fidelity)
+- [Sprint 2 - User testing outcomes](https://github.com/theta-deco/team-theta/wiki/User-Testing-Outcomes-Low-Fidelity)
+
 With this progress in mind, the [User Testing Plan](https://github.com/theta-deco/team-theta/wiki/Testing-Round-2#user-testing-plan) was improved and adapted to the decided upon design from Sprint 1, particularly integrating more questions about positive/negative language concept thoughts, the ability for the app to be used socially, as well as UX issues.
 
 - Test main user journey functionality and usability in a simple prototype.
