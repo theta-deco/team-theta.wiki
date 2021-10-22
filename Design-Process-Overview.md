@@ -80,14 +80,14 @@ Finally, we made some more UX focused changes to the layout of the application w
 
 ### App Design
 #### Low Fidelity XD files
-Low fi A: https://xd.adobe.com/view/46e4f81b-4e3e-46d1-ac1b-cac3ed04d903-13b7/
-
-Low Fi B: https://xd.adobe.com/view/e1a73e99-5452-4861-94a0-a4baaf637b96-b4f4/
+- [Low fi A](https://xd.adobe.com/view/46e4f81b-4e3e-46d1-ac1b-cac3ed04d903-13b7/)
+- [Low Fi B](https://xd.adobe.com/view/e1a73e99-5452-4861-94a0-a4baaf637b96-b4f4/)
 
 #### Features List
 
 
 ### User Testing Plan
+We wanted to test the main user journey functionality and usability, and wanted to receive feedback on the concept of positive/negative language. Please see:
 - [Sprint 2 - User testing plan](https://github.com/theta-deco/team-theta/wiki/User-Testing-Plan-Low-Fidelity)
 - [Sprint 2 - User testing outcomes](https://github.com/theta-deco/team-theta/wiki/User-Testing-Outcomes-Low-Fidelity)
 
