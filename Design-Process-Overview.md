@@ -113,6 +113,9 @@ Med/high Prototype B: https://xd.adobe.com/view/bf7a01b6-6cf9-42cc-a31b-ebed7a0d
 
 Med/high Prototype A: https://xd.adobe.com/view/562ab8db-e7c7-4ab4-893f-fee466e882ba-0379/
 
+<img src="https://cdn.discordapp.com/attachments/899510921993531422/900942524649205810/Screen_Recording_2021-10-20_at_8.26.23_pm.mov" width="200"/>
+
+
 ### Development Process
 - start session screen, wait for accept, active session screen
 - re-style entire app (text boxes, boxes around objects, nav bar, app bar icons
