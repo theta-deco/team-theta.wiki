@@ -2,7 +2,7 @@
 ![](https://cdn.discordapp.com/attachments/899510921993531422/900548558695059466/Team_Theta_A2_Poster_FINAL.png)
 
 # Brochure
-![](src="https://cdn.discordapp.com/attachments/899510921993531422/900548589544157204/Team_Theta_A5_brochure_FINAL.png" height="800")
+![](https://cdn.discordapp.com/attachments/899510921993531422/900548589544157204/Team_Theta_A5_brochure_FINAL.png)
 
 # Kickstarter Video
 [Video Link](https://youtu.be/kTgym0r-jWI)
