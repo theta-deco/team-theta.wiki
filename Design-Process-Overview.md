@@ -86,7 +86,7 @@ Finally, we made some more UX focused changes to the layout of the application w
 #### Features List
 
 #### Main Interaction Diagram
-
+<img src="https://cdn.discordapp.com/attachments/899510921993531422/900980987142504508/Capture.PNG" width="450"/>
 
 ### User Testing Plan
 We wanted to test the main user journey functionality and usability, and wanted to receive feedback on the concept of positive/negative language. Please see:
