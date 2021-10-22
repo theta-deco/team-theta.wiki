@@ -4,7 +4,7 @@
 - [Initial Research - Interview Plan](https://github.com/theta-deco/team-theta/wiki/Initial-Research-Interview-plan)
 - [Initial Research - Interview Outcomes](https://github.com/theta-deco/team-theta/wiki/Initial-Research-Interview-Outcomes)
 - [Sprint 2 - User testing plan](https://github.com/theta-deco/team-theta/wiki/User-Testing-Plan-Low-Fidelity)
-- [Sprint 2 - User testing outcomes](https://github.com/theta-deco/team-theta/wiki/User-Testing-Outcomes-1)
+- [Sprint 2 - User testing outcomes](https://github.com/theta-deco/team-theta/wiki/User-Testing-Outcomes-Low-Fidelity)
 
 # Table of Contents
 - [Introduction](https://github.com/theta-deco/team-theta/wiki/Introduction)
