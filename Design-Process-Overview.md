@@ -146,15 +146,16 @@ Work was done to provide adaptive colour schemes, dependent on the user's prefer
 
 A session was mapped out to three distinct stages:
 
-1. Creation
+1. [Creation](#session-creation)
 
-2. Interim/Wait
+2. [Interim/Wait](#interim-stage)
 
    a. Receiving an invitation
 
    b. Waiting for invitation to be accepted
 
-3. Active
+3. [Active](#active-session)
+
 
 
 
@@ -162,15 +163,15 @@ A session was mapped out to three distinct stages:
 
 The first point of interaction occurs through the Friend List page, making use of the existing implementation of the Friends List.
 
-The user selects a potential session partner by tapping on a friend.  
+_The user selects a potential session partner by tapping on a friend.  _
 <img src="https://raw.githubusercontent.com/wiki/theta-deco/team-theta/images/friend_list.png" width="200" />  
 
-The user then selects the conditions for the session (i.e., duration, number of breaks)  
+_The user then selects the conditions for the session (i.e., duration, number of breaks)  _
 <img src="https://raw.githubusercontent.com/wiki/theta-deco/team-theta/images/session_generation.png" alt="Create session" width="200" />
 
 ##### *Interim* Stage
 
-Waiting for the partner to accept that invitation.
+_Waiting for the partner to accept that invitation._
 
 <img src="https://raw.githubusercontent.com/wiki/theta-deco/team-theta/images/session_invitation_waiting.png" alt="Invitation Waiting for acceptance" width="200" /> <img src="https://raw.githubusercontent.com/wiki/theta-deco/team-theta/images/session_invitation_received.png" alt="Received invitation" width="200" />
 
