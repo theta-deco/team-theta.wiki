@@ -79,11 +79,13 @@ Finally, we made some more UX focused changes to the layout of the application w
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/899532535653101568/dev_11.png" width="450"/>
 
 ### App Design
+#### Low Fidelity XD files
 Low fi A: https://xd.adobe.com/view/46e4f81b-4e3e-46d1-ac1b-cac3ed04d903-13b7/
+
 Low Fi B: https://xd.adobe.com/view/e1a73e99-5452-4861-94a0-a4baaf637b96-b4f4/
 
-#### Alternative Language
-While this development progressed, the design-focused members of the team further researched alternative language and design choices that could be used to either positively motivate or negatively guilt users into improving their behaviours. Extremely positive feedback was received on this topic, setting in stone the concept of having a modular application that would adapt its language style depending on the habits of the individual user. This was out-of-scope for development at the time, so we instead made a plan for how this functionality should appear to users, for the development team to produce in the final sprint.
+#### Features List
+
 
 ### User Testing Plan
 With this progress in mind, the [User Testing Plan](https://github.com/theta-deco/team-theta/wiki/Testing-Round-2#user-testing-plan) was improved and adapted to the decided upon design from Sprint 1, particularly integrating more questions about positive/negative language concept thoughts, the ability for the app to be used socially, as well as UX issues.
