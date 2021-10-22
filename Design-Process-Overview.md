@@ -85,6 +85,8 @@ Finally, we made some more UX focused changes to the layout of the application w
 
 #### Features List
 
+#### Main Interaction Diagram
+
 
 ### User Testing Plan
 We wanted to test the main user journey functionality and usability, and wanted to receive feedback on the concept of positive/negative language. Please see:
