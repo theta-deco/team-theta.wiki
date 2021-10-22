@@ -87,11 +87,7 @@ Finally, we made some more UX focused changes to the layout of the application w
 #### Features List
 
 #### Main Interaction Diagram
-<img src="https://cdn.discordapp.com/attachments/899510921993531422/900985433918439444/i1.PNG" width="300px"/>
-
-<img src="https://cdn.discordapp.com/attachments/899510921993531422/900984474588815370/i2.PNG" width="300px"/>
-
-<img src="https://cdn.discordapp.com/attachments/899510921993531422/900984475431874600/i3.PNG" width="300px"/>
+<img src="https://cdn.discordapp.com/attachments/899510921993531422/900988341967790140/5.png">
 
 
 ### User Testing Plan
