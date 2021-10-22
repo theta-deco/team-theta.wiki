@@ -1,4 +1,8 @@
-Preliminary Research
+## Key Insights
+* Fear of Missing Out
+* Behaviour Change Methods
+
+## Preliminary Research
 Paper 1:
 _Gloria Mark, Shamsi Iqbal, and Mary Czerwinski. 2017. How blocking distractions affects workplace focus and productivity. In Proceedings of the 2017 ACM International Joint Conference on Pervasive and Ubiquitous Computing and Proceedings of the 2017 ACM International Symposium on Wearable Computers (UbiComp '17). Association for Computing Machinery, New York, NY, USA, 928–934. DOI: https://doi-org.ezproxy.library.uq.edu.au/10.1145/3123024.3124558_
 
