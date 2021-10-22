@@ -49,11 +49,7 @@ At this stage, the application was hard to understand both in concept and conten
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/899530967134371890/111.png" width="200"/>
 
 ### Future Directions
-The main ideas that were discussed were how the main interaction will be structured, how to encourage/discourage users and how navigation should work considering the app will be on a phone. We had been researching on how to either solve distractions or bring awareness to the detriment distractions have within the workspace. However, the wireframes revealed that both aspects of the distractions domain could be investigated. It was at this stage that the two aims for the pair of prototypes was developed. 
-
-| Prototype A   | Prototype B   | Prototype B   |
-| ------------- |-------------  |-------------  |
-| col 3 is      | right-aligned | right-aligned |
+Two separate prototypes can be created by combining the initial research key insights and functionality outlined from the wireframes. The first prototype, aiming to bring awareness to the detriment distractions have on productivity, will use negative language to elicit a "fear of missing out". Over a period of time, it is expected that users will identify distractions and become aware of how they are negatively impacting their work ethic. This prototype will not function as a solution, but rather as an assistive tool. The second prototype aims to mitigate distracting behaviour through using positive language to encourage users and their partner to stay on task. Research suggested that continually becoming distracted is a habit. It showed that positive reinforcement and holding social accountability will reduce the affects of distractions over a period of time.
 
 
 ## Sprint 2
