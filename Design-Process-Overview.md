@@ -85,7 +85,7 @@ Finally, we made some more UX focused changes to the layout of the application w
 - [Low Fi B](https://xd.adobe.com/view/e1a73e99-5452-4861-94a0-a4baaf637b96-b4f4/)
 
 #### Features List
-![](https://cdn.discordapp.com/attachments/899510921993531422/900989841947369483/Prototype_A.png)
+<img src="https://cdn.discordapp.com/attachments/899510921993531422/900989841947369483/Prototype_A.png" height="400"/>
 
 #### Main Interaction Diagram
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/900988341967790140/5.png">
