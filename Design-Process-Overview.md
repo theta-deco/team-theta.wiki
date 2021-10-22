@@ -15,41 +15,52 @@ The target audience of the application is undergraduate university students betw
 
 ## Sprint 1
 
-- We wanted to have three people do wireframes to have multiple thought processes on what could be created for the app.
-- Wanted to give the developers a visualisation to get everyone on the same page.
-- Lead into a low fidelity prototype.
-
+### MVP
 
 Firstly we identified the MVP features of the application. 
 ![](https://cdn.discordapp.com/attachments/899510921993531422/899520321147793448/1NVzETO3ZuwlbJUh-ExnwI3woayj8clkJYJgrAyK60gIrwjxgRyx4IMu1bNFCiA.png)
 
-At this stage, the application was hard to understand both in concept and content. We created 3 separate wireframes to visualise how the application might look and the main interactions. 
+### Wireframes
+At this stage, the application was hard to understand both in concept and content. We created 3 separate wireframes to visualise how the application might look and the main interactions. These wireframes were then used to create a cohesive image of how the application should work.
 
-### Wireframes 1
-<img src="https://cdn.discordapp.com/attachments/899510921993531422/899530288835751966/1.png" width="200"/>
-<img src="https://cdn.discordapp.com/attachments/899530289058021457/899530343768547328/2.png" width="200"/>
-<img src="https://cdn.discordapp.com/attachments/899530289058021457/899530345106509875/3.png" width="200"/>
-<img src="https://cdn.discordapp.com/attachments/899530289058021457/899530346067025941/4.png" width="200"/>
-<img src="https://cdn.discordapp.com/attachments/899530289058021457/899530347551813652/5.png" width="200"/>
+**Homepage**
 
-### Wireframes 2
-<img src="https://cdn.discordapp.com/attachments/899510921993531422/899530512044007474/11.png" width="400"/>
-<img src="https://cdn.discordapp.com/attachments/899530512249532426/899530554507165746/22.png" width="200"/>
-<img src="https://cdn.discordapp.com/attachments/899530512249532426/899530556180692992/33.png" width="400"/>
-<img src="https://cdn.discordapp.com/attachments/899530512249532426/899530622119329842/44.png" width="400"/>
+<img src="https://cdn.discordapp.com/attachments/899530289058021457/899530345106509875/3.png" height="400"/>
+<img src="https://cdn.discordapp.com/attachments/899510921993531422/899530512044007474/11.png" height="400"/>
+<img src="https://cdn.discordapp.com/attachments/899530966870142999/899531012361568357/333.png" height="400"/>
 
-### Wireframes 3
-<img src="https://cdn.discordapp.com/attachments/899510921993531422/899530967134371890/111.png" width="200"/>
-<img src="https://cdn.discordapp.com/attachments/899530966870142999/899531009878536222/222.png" width="200"/>
-<img src="https://cdn.discordapp.com/attachments/899530966870142999/899531012361568357/333.png" width="200"/>
-<img src="https://cdn.discordapp.com/attachments/899530966870142999/899531013871521792/444.png" width="200"/>
 
-These wireframes were then used to create a cohesive image of how the application should work. The main ideas that were discussed were how the main interaction will be structured, how to encourage/discourage users and how navigation should work considering the app will be on a phone. We also found out what we didn't know, for example how breaks should work since research suggests that breaks are important for ideal workflow.
+**Friends Page**
+
+<img src="https://cdn.discordapp.com/attachments/899510921993531422/899530288835751966/1.png" height="400"/>
+<img src="https://cdn.discordapp.com/attachments/899530512249532426/899530554507165746/22.png" height="400"/>
+<img src="https://cdn.discordapp.com/attachments/899530966870142999/899531009878536222/222.png" height="400"/>
+
+
+**Statistics Page**
+
+<img src="https://cdn.discordapp.com/attachments/899530289058021457/899530346067025941/4.png" height="400"/>
+<img src="https://cdn.discordapp.com/attachments/899530289058021457/899530347551813652/5.png" height="400"/>
+<img src="https://cdn.discordapp.com/attachments/899530512249532426/899530622119329842/44.png" height="400"/>
+<img src="https://cdn.discordapp.com/attachments/899530966870142999/899531013871521792/444.png" height="400"/>
+
+
+**Session Page**
+
+<img src="https://cdn.discordapp.com/attachments/899530289058021457/899530343768547328/2.png" height="400"/>
+<img src="https://cdn.discordapp.com/attachments/899530512249532426/899530556180692992/33.png" height="400"/>
+<img src="https://cdn.discordapp.com/attachments/899510921993531422/899530967134371890/111.png" height="400"/>
+
+### Next Steps
+Two separate prototypes can be created by combining the initial research key insights and functionality outlined from the wireframes. 
+
+The first prototype, aiming to bring awareness to the detriment distractions have on productivity, will use negative language to elicit a "fear of missing out". Over a period of time, it is expected that users will identify distractions and become aware of how they are negatively impacting their work ethic. This prototype will not function as a solution, but rather as an assistive tool. 
+
+The second prototype aims to mitigate distracting behaviour through using positive language to encourage users and their partner to stay on task. Research suggested that continually becoming distracted is a habit. It showed that positive reinforcement and holding social accountability will reduce the affects of distractions over a period of time.
+
 
 ## Sprint 2
-This sprint contained a very discrete split between the design- and development-focused members, as further research was required, however the planned timeline insisted that development begin.
-After eliciting required features through the wireframes produced, testing conducted and feedback received in Sprint 1, the team began development of the live application.
-Throughout this stage, the intention was not to produce a usable product, rather to provide time for the team to understand the frameworks to be used and produce a skeleton which contained only core functionalities.
+This sprint contained a very discrete split between the design- and development-focused members, as further research was required, however the planned timeline insisted that development begin. After eliciting required features through the wireframes produced, testing conducted and feedback received in Sprint 1, the team began development of the live application. Throughout this stage, the intention was not to produce a usable product, rather to provide time for the team to understand the frameworks to be used and produce a skeleton which contained only core functionalities.
 
 ### App Development
 #### Phase 1: Skeleton
@@ -67,7 +78,10 @@ Finally, we made some more UX focused changes to the layout of the application w
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/899532535300780062/dev_10.png" width="300"/>
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/899532535653101568/dev_11.png" width="450"/>
 
-### Alternative Language
+### App Design
+
+
+#### Alternative Language
 While this development progressed, the design-focused members of the team further researched alternative language and design choices that could be used to either positively motivate or negatively guilt users into improving their behaviours. Extremely positive feedback was received on this topic, setting in stone the concept of having a modular application that would adapt its language style depending on the habits of the individual user. This was out-of-scope for development at the time, so we instead made a plan for how this functionality should appear to users, for the development team to produce in the final sprint.
 
 ### User Testing Plan
