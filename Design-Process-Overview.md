@@ -11,7 +11,7 @@
 Initial research via Interviews with the general public and literature reviews around distractions were conducted to narrow down our problem space. Interviewees were found to frequently distract themselves on mobile applications like YouTube, Snapchat, Messenger, Reddit, and TikTok. Literature reviews revealed distractions decrease productivity and increase mental fatigue. The problem space we focused on is mobile distractions in the workspace.  
 
 ## Defined Audience.
-The target audience of the application is undergraduate university students between the ages of 18 – 30. Who have a daily screen time over 6 hours. Interviews revealed that this demographic, generally in their first stages of self-management, have poor time management, organisation skills, impulse control, and focus. Therefore, an application to solve or bring awareness to the distraction’s domain would have a large impact on those in their first stages of self-management.
+The target audience of the application is undergraduate university students between the ages of 18 – 30; who have a daily screen time over 6 hours. Interviews revealed that this demographic, generally in their first stages of self-management, have poor time management, organisation skills, impulse control, and focus. Therefore, an application to solve or bring awareness to the distraction’s domain would have a large impact on those in their first stages of self-management.
 
 ## Sprint 1
 
@@ -23,7 +23,7 @@ The target audience of the application is undergraduate university students betw
 Firstly we identified the MVP features of the application. 
 ![](https://cdn.discordapp.com/attachments/899510921993531422/899520321147793448/1NVzETO3ZuwlbJUh-ExnwI3woayj8clkJYJgrAyK60gIrwjxgRyx4IMu1bNFCiA.png)
 
-At this stage, the application was hard to understand both in concept and content. We created 3 seperate wireframes to visualise how the application might look and the main interactions. 
+At this stage, the application was hard to understand both in concept and content. We created 3 separate wireframes to visualise how the application might look and the main interactions. 
 
 ### Wireframes 1
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/899530288835751966/1.png" width="200"/>
@@ -102,12 +102,121 @@ Med/high Prototype B: https://xd.adobe.com/view/bf7a01b6-6cf9-42cc-a31b-ebed7a0d
 
 Med/high Prototype A: https://xd.adobe.com/view/562ab8db-e7c7-4ab4-893f-fee466e882ba-0379/
 
+------
+
 ### Development Process
-- start session screen, wait for accept, active session screen
-- re-style entire app (text boxes, boxes around objects, nav bar, app bar icons
-- profile pictures
-- home page displaying session data
-- profile page
+
+#### Responsive theming
+
+Work was done to provide adaptive colour schemes, dependent on the user's preferences. This required a more considered approach, default and prior static styles were overriden/updated to instead reference our provided style class: `ThemeData`. This allowed theme changes to cascade through the application, avoiding manually styling of each component piece. Examples of distinct styles are shown in the following sections.
+
+#### Session Implementation
+
+A session was mapped out to three distinct stages:
+
+1. Creation
+
+2. Interim/Wait
+
+   a. Receiving an invitation
+
+   b. Waiting for invitation to be accepted
+
+3. Active
+
+
+
+##### Session *Creation*
+
+The first point of interaction occurs through the Friend List page, making use of the existing implementation of the Friends List.
+
+The user selects a potential session partner by tapping on a friend.
+
+<img src="images\friend_list.png" align="left" style="width:200px;" />
+
+The user then selects the conditions for the session (i.e., duration, number of breaks)
+
+<img src="images\session_generation.png" alt="Create session" align="left" style="width:200px;" />
+
+##### *Interim* Stage
+
+Waiting for the partner to accept that invitation.
+
+<img src="images\session_invitation_waiting.png" alt="Invitation Waiting for acceptance" align="left" style="width:200px;" /> <img src="images\session_invitation_received.png" alt="Received invitation" align="left" style="width:200px;" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+##### *Active* Session
+
+<img src="images\session_in_progress_light.png" alt="Active session - light" align="left" style="width:200px;" /><img src="images\session_in_progress_dark.png" alt="Active session - dark" align="left" style="width:200px;" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#### Home Page
+
+The home page was populated with Cards, each of which hosted content responsive to recent activity of the User.
+
+<img src="images\home_page_light.png" alt="Home Page - light" align="left" style="width:200px;" /><img src="images\home_page.png" alt="Home Page - dark" align="left" style="width:200px;" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#### Profile Page
+
+A profile page was created, which offered the user:
+
+- Broader statistics of use
+- The ability to log out!
+- Configuration of app settings (e.g., Positive/Negative modes)
+- Personalising of details (e.g, providing a profile picture)
+
+<img src="images\profile_page.png" alt="Profile page" align="left" style="width:300px;" />
+
 
 
 Live user interface that was interactive and mobile.  
