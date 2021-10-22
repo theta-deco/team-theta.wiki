@@ -103,11 +103,11 @@ While this development progressed, the design-focused members of the team furthe
 During the second round of Stand-ups, extremely positive feedback was received on this topic, setting in stone the concept of having a modular application that would adapt its language style depending on the habits of the individual user.  
 Additional research avenues brought up during this Stand-up - which will be further explored in Sprint 3 - were;
 
-#### Statistic Calculation & Communcation
+#### Statistic Calculation & Communication
 Since the app relies heavily on matching and ranking users based on their habits and overall level of focus, calculations would be needed to determine this score, so the parameters of these need to be determined. Secondly, to communicate this score, it was recommended that emoji/symbols were used instead of an actual score to give users a more intuitive understanding of the concept.
 
 #### Competitive Environment
-To successfully motivate/guilt users into pushing themselves further and improving their focus levels and hence score, it's important that friends can quickly compare against each other. The tean will need to discover the most effective way of acheiving this, which will likely be closely tied in with the statistic communcation through symbols as detailed above.
+To successfully motivate/guilt users into pushing themselves further and improving their focus levels and hence score, it's important that friends can quickly compare against each other. The team will need to discover the most effective way of achieving this, which will likely be closely tied in with the statistic communication through symbols as detailed above.
 
 
 ## Sprint 3
