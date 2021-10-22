@@ -56,7 +56,7 @@ Two separate prototypes can be created by combining the initial research key ins
 
 The first prototype, aiming to bring awareness to the detriment distractions have on productivity, will use negative language to elicit a "fear of missing out". Over a period of time, it is expected that users will identify distractions and become aware of how they are negatively impacting their work ethic. This prototype will not function as a solution, but rather as an assistive tool. 
 
-The second prototype aims to mitigate distracting behaviour through using positive language to encourage users and their partner to stay on task. Research suggested that continually becoming distracted is a habit. It showed that positive reinforcement and holding social accountability will reduce the affects of distractions over a period of time.
+The second prototype aims to mitigate distracting behaviour through using positive language to encourage users and their partner to stay on task. Research suggested that continually becoming distracted is a habit. It showed that positive reinforcement and holding social accountability will reduce the effects of distractions over a period of time.
 
 
 ## Sprint 2
