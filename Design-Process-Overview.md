@@ -62,7 +62,7 @@ The second prototype aims to mitigate distracting behaviour through using positi
 ## Sprint 2
 This sprint contained a discrete split between the design and development focused members, because further research was required, however the planned timeline insisted that development begin. After eliciting required features through the wireframes, the low fidelity design was created, testing was conducted and feedback received. Additionally, the team began development of the live application skeleton.
 
-### App Development
+### Development Process
 #### Phase 1: Skeleton
 Getting a foot in the door is always the most difficult aspect of beginning a new project, so to get started we developed a simple authentication system and placed some widgets around the screen to help us develop an understanding of the environment.  
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/899532524525617222/dev_4.png" width="300"/>
@@ -78,7 +78,7 @@ Finally, we made some more UX focused changes to the layout of the application w
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/899532535300780062/dev_10.png" width="300"/>
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/899532535653101568/dev_11.png" width="450"/>
 
-### App Design
+### Design Process
 #### Low Fidelity XD files
 - [Low fi A](https://xd.adobe.com/view/46e4f81b-4e3e-46d1-ac1b-cac3ed04d903-13b7/)
 - [Low Fi B](https://xd.adobe.com/view/e1a73e99-5452-4861-94a0-a4baaf637b96-b4f4/)
@@ -86,7 +86,6 @@ Finally, we made some more UX focused changes to the layout of the application w
 #### Features List
 
 #### Main Interaction Diagram
-<img src="https://cdn.discordapp.com/attachments/899510921993531422/900980987142504508/Capture.PNG" width="450"/>
 
 ### User Testing Plan
 We wanted to test the main user journey functionality and usability, and wanted to receive feedback on the concept of positive/negative language. Please see:
@@ -114,9 +113,9 @@ To successfully motivate/guilt users into pushing themselves further and improvi
 
 ## Sprint 3
 
-### Design Process
 Sprint three for designers consisted of applying key insights, generating aesthetics and fleshing out functionality to create a high fidelity design prototype. Developers were tasked with creating a live interactive user interface that was mobile as well as integrating core functionality of the web application.
 
+### Design Process
 #### Phase 1: Usability
 Key insights were compiled and reviewed with a focus on resolving user paint points. It was clear from the feedback that updates were required to the main navigation and iconography within the app. The bottom navigation was updated with this in mind with secondary functionality being reserved for the top of the page.
 
@@ -132,11 +131,13 @@ In addition to usability improvements, the aesthetic of the app was created. A b
 #### Phase 3: Functionality
 Finally, all functionality was created within Adobe XD and can be viewed from the link below. The focus was to allow the user to simulate adding friends, starting a session and receiving notifications. Secondary functionality such as logging in and viewing your profile was also created. The main purpose of creating an interactive prototype was to assist the developers in creating accurate functionality for the application that met the users needs. The developers were able to take the simulated functionality and implement it into the mobile application.
 
-Med/high Prototype B: https://xd.adobe.com/view/bf7a01b6-6cf9-42cc-a31b-ebed7a0de554-ea29/
+High Fidelity Prototype A: https://xd.adobe.com/view/562ab8db-e7c7-4ab4-893f-fee466e882ba-0379/
 
-Med/high Prototype A: https://xd.adobe.com/view/562ab8db-e7c7-4ab4-893f-fee466e882ba-0379/
+High Fidelity Prototype B: https://xd.adobe.com/view/bf7a01b6-6cf9-42cc-a31b-ebed7a0de554-ea29/
 
-------
+
+#### Main Interaction Diagram
+<img src="https://cdn.discordapp.com/attachments/899510921993531422/900980987142504508/Capture.PNG" width="450"/>
 
 ### Development Process
 
