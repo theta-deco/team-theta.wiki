@@ -26,6 +26,11 @@ Firstly we identified the MVP features of the application.
 At this stage, the application was hard to understand both in concept and content. We created 3 seperate wireframes to visualise how the application might look and the main interactions. 
 
 ### Wireframes 1
+**Homepage**
+**Friends Page**
+**Statistics Page**
+**Session Page/s**
+
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/899530288835751966/1.png" width="200"/>
 <img src="https://cdn.discordapp.com/attachments/899530289058021457/899530343768547328/2.png" width="200"/>
 <img src="https://cdn.discordapp.com/attachments/899530289058021457/899530345106509875/3.png" width="200"/>
