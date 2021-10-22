@@ -3,6 +3,7 @@
 - [Gantt Chart](https://github.com/theta-deco/team-theta/wiki/Gantt-Chart)
 - [Initial Research - Interview Plan](https://github.com/theta-deco/team-theta/wiki/Initial-Research-Interview-plan)
 - [Initial Research - Interview Outcomes](https://github.com/theta-deco/team-theta/wiki/Initial-Research-Interview-Outcomes)
+- [Sprint 1 - Wireframes Key Insights](https://github.com/theta-deco/team-theta/wiki/Key-Insights-From-Wireframes)
 - [Sprint 2 - User testing plan](https://github.com/theta-deco/team-theta/wiki/User-Testing-Plan-Low-Fidelity)
 - [Sprint 2 - User testing outcomes](https://github.com/theta-deco/team-theta/wiki/User-Testing-Outcomes-Low-Fidelity)
 
