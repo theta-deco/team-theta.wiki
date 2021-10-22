@@ -58,6 +58,7 @@ The first prototype, aiming to bring awareness to the detriment distractions hav
 
 The second prototype aims to mitigate distracting behaviour through using positive language to encourage users and their partner to stay on task. Research suggested that continually becoming distracted is a habit. It showed that positive reinforcement and holding social accountability will reduce the effects of distractions over a period of time.
 
+Both of these prototype ideations will be further explored and detailed in future Sprints, as both concepts could be equally impactful.
 
 ## Sprint 2
 This sprint contained a discrete split between the design and development focused members, because further research was required, however the planned timeline insisted that development begin. After eliciting required features through the wireframes, the low fidelity design was created, testing was conducted and feedback received. Additionally, the team began development of the live application skeleton.
