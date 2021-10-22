@@ -15,8 +15,7 @@ Order 2:
 2. Interview questions
   1. 1 &amp; 2
 3. Script
-4. Interview questions
-  1. The rest of the questions
+4. The rest of the interview questions
 5. SUS
 
 ### Method
