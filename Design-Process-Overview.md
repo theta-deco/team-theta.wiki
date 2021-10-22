@@ -51,9 +51,9 @@ At this stage, the application was hard to understand both in concept and conten
 ### Future Directions
 The main ideas that were discussed were how the main interaction will be structured, how to encourage/discourage users and how navigation should work considering the app will be on a phone. We had been researching on how to either solve distractions or bring awareness to the detriment distractions have within the workspace. However, the wireframes revealed that both aspects of the distractions domain could be investigated. It was at this stage that the two aims for the pair of prototypes was developed. 
 
-| Prototype A   | Prototype B   |
-| ------------- |-------------  |
-| col 3 is      | right-aligned |
+| Prototype A   | Prototype B   | Prototype B   |
+| ------------- |-------------  |-------------  |
+| col 3 is      | right-aligned | right-aligned |
 
 
 ## Sprint 2
