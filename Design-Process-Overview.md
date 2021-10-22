@@ -48,14 +48,16 @@ At this stage, the application was hard to understand both in concept and conten
 <img src="https://cdn.discordapp.com/attachments/899530512249532426/899530556180692992/33.png" width="400"/>
 <img src="https://cdn.discordapp.com/attachments/899510921993531422/899530967134371890/111.png" width="200"/>
 
-### Future Directions
-Two separate prototypes can be created by combining the initial research key insights and functionality outlined from the wireframes. The first prototype, aiming to bring awareness to the detriment distractions have on productivity, will use negative language to elicit a "fear of missing out". Over a period of time, it is expected that users will identify distractions and become aware of how they are negatively impacting their work ethic. This prototype will not function as a solution, but rather as an assistive tool. The second prototype aims to mitigate distracting behaviour through using positive language to encourage users and their partner to stay on task. Research suggested that continually becoming distracted is a habit. It showed that positive reinforcement and holding social accountability will reduce the affects of distractions over a period of time.
+### Next Steps
+Two separate prototypes can be created by combining the initial research key insights and functionality outlined from the wireframes. 
+
+The first prototype, aiming to bring awareness to the detriment distractions have on productivity, will use negative language to elicit a "fear of missing out". Over a period of time, it is expected that users will identify distractions and become aware of how they are negatively impacting their work ethic. This prototype will not function as a solution, but rather as an assistive tool. 
+
+The second prototype aims to mitigate distracting behaviour through using positive language to encourage users and their partner to stay on task. Research suggested that continually becoming distracted is a habit. It showed that positive reinforcement and holding social accountability will reduce the affects of distractions over a period of time.
 
 
 ## Sprint 2
-This sprint contained a very discrete split between the design- and development-focused members, as further research was required, however the planned timeline insisted that development begin.
-After eliciting required features through the wireframes produced, testing conducted and feedback received in Sprint 1, the team began development of the live application.
-Throughout this stage, the intention was not to produce a usable product, rather to provide time for the team to understand the frameworks to be used and produce a skeleton which contained only core functionalities.
+This sprint contained a very discrete split between the design- and development-focused members, as further research was required, however the planned timeline insisted that development begin. After eliciting required features through the wireframes produced, testing conducted and feedback received in Sprint 1, the team began development of the live application. Throughout this stage, the intention was not to produce a usable product, rather to provide time for the team to understand the frameworks to be used and produce a skeleton which contained only core functionalities.
 
 ### App Development
 #### Phase 1: Skeleton
